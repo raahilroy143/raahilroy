@@ -23,7 +23,9 @@ OUT="$ROOT/app/src/main/assets/bootstrap"
 SRC_ROOT="$ROOT/bootstrap/src"
 ALL_ARCH=(aarch64 arm x86_64 i686)
 FETCH=0
-URL_BASE="${BOOTSTRAP_URL_BASE:-}"
+# Default: the latest official Termux bootstrap (a full Linux userland for
+# Android). Override with BOOTSTRAP_URL_BASE if you build your own rootfs.
+URL_BASE="${BOOTSTRAP_URL_BASE:-https://github.com/termux/termux-packages/releases/download/bootstrap-2026.07.12-r1+apt.android-7}"
 
 while [ $# -gt 0 ]; do
     case "$1" in

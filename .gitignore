@@ -83,3 +83,6 @@ lint/generated/
 lint/outputs/
 lint/tmp/
 # lint/reports/
+
+# Fetched bootstrap binaries (built by make-bootstrap.sh / CI)
+app/src/main/assets/bootstrap/*.zip
