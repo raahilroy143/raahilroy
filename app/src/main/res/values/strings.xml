@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NativTerm</string>
+    <string name="bootstrap_installing">Installing bootstrap…</string>
+    <string name="bootstrap_failed">Bootstrap failed. Check logs.</string>
+    <string name="menu_new_session">New session</string>
+    <string name="menu_close">Close</string>
+</resources>
